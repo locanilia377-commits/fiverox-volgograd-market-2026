@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="./?area=volgograd#market">
+<meta http-equiv="refresh" content="1; url=./?area=volgograd#market">
+<title>FIVEROX · Волгоград</title>
+<script>
+  const current = new URL(location.href);
+  const target = new URL('./', current);
+  target.search = current.search;
+  target.searchParams.set('area', 'volgograd');
+  target.hash = current.hash || 'market';
+  location.replace(target);
+</script>
+<p><a href="./?area=volgograd#market">Волгоград · исследование FIVEROX</a></p>
+</html>
